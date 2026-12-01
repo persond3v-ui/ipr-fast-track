@@ -1,0 +1,581 @@
+{
+ "schema": 3,
+ "books": [
+  {
+   "name": "ipr",
+   "title": "IPR and Patent Filing: mastery in six hours",
+   "for": "a B.Tech student with no background in law who must write 2-, 5- and 10-mark answers on Intellectual Property Rights and patent filing, in six hours of focused study",
+   "parts": [
+    {
+     "title": "",
+     "chapters": [
+      {
+       "n": 1,
+       "title": "What intellectual property is, and who makes the rules",
+       "file": "ipr/chapters/01-foundations.md",
+       "state": "written",
+       "words": 7116,
+       "sections": [
+        {
+         "id": "1.1",
+         "title": "The six-hour route, and how to remember",
+         "kind": "short",
+         "level": 1,
+         "state": "written",
+         "words": 589,
+         "teaches": [
+          "six-hour-route"
+         ],
+         "anchor": "11-the-six-hour-route-and-how-to-remember"
+        },
+        {
+         "id": "1.2",
+         "title": "Creations of the mind: what IP is and why it exists",
+         "kind": "lesson",
+         "level": 1,
+         "state": "written",
+         "words": 1849,
+         "teaches": [
+          "intellectual-property",
+          "ip-types"
+         ],
+         "anchor": "12-creations-of-the-mind-what-ip-is-and-why-it-exists"
+        },
+        {
+         "id": "1.3",
+         "title": "Intellectual property against physical property",
+         "kind": "short",
+         "level": 1,
+         "state": "written",
+         "words": 426,
+         "teaches": [
+          "ip-vs-physical"
+         ],
+         "anchor": "13-intellectual-property-against-physical-property"
+        },
+        {
+         "id": "1.4",
+         "title": "The global rules: WTO, TRIPS, WIPO and five treaties",
+         "kind": "lesson",
+         "level": 1,
+         "state": "written",
+         "words": 2107,
+         "teaches": [
+          "wipo",
+          "ip-treaties",
+          "wto",
+          "trips"
+         ],
+         "anchor": "14-the-global-rules-wto-trips-wipo-and-five-treaties"
+        },
+        {
+         "id": "1.5",
+         "title": "Traditional knowledge, biopiracy and trade secrets",
+         "kind": "lesson",
+         "level": 1,
+         "state": "written",
+         "words": 1701,
+         "teaches": [
+          "traditional-knowledge",
+          "biopiracy",
+          "trade-secret"
+         ],
+         "anchor": "15-traditional-knowledge-biopiracy-and-trade-secrets"
+        },
+        {
+         "id": "1.6",
+         "title": "Practice",
+         "kind": "practice",
+         "level": 1,
+         "state": "written",
+         "words": 444,
+         "teaches": [],
+         "anchor": "16-practice"
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "title": "Patents: from an idea to a granted patent",
+       "file": "ipr/chapters/02-patents.md",
+       "state": "written",
+       "words": 8185,
+       "sections": [
+        {
+         "id": "2.1",
+         "title": "What a patent is, and the three tests",
+         "kind": "lesson",
+         "level": 1,
+         "state": "written",
+         "words": 1816,
+         "teaches": [
+          "patent",
+          "novelty",
+          "inventive-step",
+          "industrial-application"
+         ],
+         "anchor": "21-what-a-patent-is-and-the-three-tests"
+        },
+        {
+         "id": "2.2",
+         "title": "What cannot be patented: Sections 3 and 4",
+         "kind": "lesson",
+         "level": 1,
+         "state": "written",
+         "words": 1427,
+         "teaches": [
+          "non-patentable"
+         ],
+         "anchor": "22-what-cannot-be-patented-sections-3-and-4"
+        },
+        {
+         "id": "2.3",
+         "title": "Filing in India: from disclosure to grant",
+         "kind": "lesson",
+         "level": 1,
+         "state": "written",
+         "words": 1844,
+         "teaches": [
+          "patent-procedure",
+          "provisional-specification",
+          "fer"
+         ],
+         "anchor": "23-filing-in-india-from-disclosure-to-grant"
+        },
+        {
+         "id": "2.4",
+         "title": "After grant: rights, duties, oppositions and compulsory licences",
+         "kind": "lesson",
+         "level": 1,
+         "state": "written",
+         "words": 1346,
+         "teaches": [
+          "patentee-rights",
+          "opposition",
+          "compulsory-licence"
+         ],
+         "anchor": "24-after-grant-rights-duties-oppositions-and-compulsory-licences"
+        },
+        {
+         "id": "2.5",
+         "title": "Infringement, remedies and the patent authorities",
+         "kind": "short",
+         "level": 1,
+         "state": "written",
+         "words": 746,
+         "teaches": [
+          "patent-infringement",
+          "patent-authorities"
+         ],
+         "anchor": "25-infringement-remedies-and-the-patent-authorities"
+        },
+        {
+         "id": "2.6",
+         "title": "Going abroad: Paris priority and the PCT",
+         "kind": "short",
+         "level": 1,
+         "state": "written",
+         "words": 500,
+         "teaches": [
+          "pct"
+         ],
+         "anchor": "26-going-abroad-paris-priority-and-the-pct"
+        },
+        {
+         "id": "2.7",
+         "title": "Practice",
+         "kind": "practice",
+         "level": 1,
+         "state": "written",
+         "words": 506,
+         "teaches": [],
+         "anchor": "27-practice"
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "title": "Copyright: protecting expression",
+       "file": "ipr/chapters/03-copyright.md",
+       "state": "written",
+       "words": 5955,
+       "sections": [
+        {
+         "id": "3.1",
+         "title": "What copyright protects",
+         "kind": "lesson",
+         "level": 1,
+         "state": "written",
+         "words": 1449,
+         "teaches": [
+          "copyright",
+          "copyright-works",
+          "originality"
+         ],
+         "anchor": "31-what-copyright-protects"
+        },
+        {
+         "id": "3.2",
+         "title": "Who owns it, and for how long",
+         "kind": "short",
+         "level": 1,
+         "state": "written",
+         "words": 924,
+         "teaches": [
+          "first-owner",
+          "copyright-term"
+         ],
+         "anchor": "32-who-owns-it-and-for-how-long"
+        },
+        {
+         "id": "3.3",
+         "title": "The rights: economic, moral and related",
+         "kind": "short",
+         "level": 1,
+         "state": "written",
+         "words": 877,
+         "teaches": [
+          "economic-rights",
+          "moral-rights",
+          "related-rights"
+         ],
+         "anchor": "33-the-rights-economic-moral-and-related"
+        },
+        {
+         "id": "3.4",
+         "title": "Fair dealing, registration and remedies",
+         "kind": "lesson",
+         "level": 1,
+         "state": "written",
+         "words": 1427,
+         "teaches": [
+          "fair-dealing",
+          "copyright-registration",
+          "copyright-remedies"
+         ],
+         "anchor": "34-fair-dealing-registration-and-remedies"
+        },
+        {
+         "id": "3.5",
+         "title": "Copyright online: piracy, ISPs and Google Books",
+         "kind": "short",
+         "level": 1,
+         "state": "written",
+         "words": 788,
+         "teaches": [
+          "isp-liability"
+         ],
+         "anchor": "35-copyright-online-piracy-isps-and-google-books"
+        },
+        {
+         "id": "3.6",
+         "title": "Practice",
+         "kind": "practice",
+         "level": 1,
+         "state": "written",
+         "words": 490,
+         "teaches": [],
+         "anchor": "36-practice"
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "title": "Trademarks: protecting a brand",
+       "file": "ipr/chapters/04-trademarks.md",
+       "state": "written",
+       "words": 6214,
+       "sections": [
+        {
+         "id": "4.1",
+         "title": "What a trademark is, and its kinds",
+         "kind": "lesson",
+         "level": 1,
+         "state": "written",
+         "words": 1335,
+         "teaches": [
+          "trademark",
+          "mark-types"
+         ],
+         "anchor": "41-what-a-trademark-is-and-its-kinds"
+        },
+        {
+         "id": "4.2",
+         "title": "What cannot be registered: absolute and relative grounds",
+         "kind": "lesson",
+         "level": 1,
+         "state": "written",
+         "words": 1397,
+         "teaches": [
+          "distinctiveness",
+          "absolute-grounds",
+          "relative-grounds"
+         ],
+         "anchor": "42-what-cannot-be-registered-absolute-and-relative-grounds"
+        },
+        {
+         "id": "4.3",
+         "title": "Registering, renewing, and the ™ and ® symbols",
+         "kind": "short",
+         "level": 1,
+         "state": "written",
+         "words": 889,
+         "teaches": [
+          "tm-registration",
+          "tm-renewal"
+         ],
+         "anchor": "43-registering-renewing-and-the--and--symbols"
+        },
+        {
+         "id": "4.4",
+         "title": "Infringement, passing off and dilution",
+         "kind": "lesson",
+         "level": 1,
+         "state": "written",
+         "words": 1640,
+         "teaches": [
+          "tm-infringement",
+          "deceptive-similarity",
+          "passing-off",
+          "dilution"
+         ],
+         "anchor": "44-infringement-passing-off-and-dilution"
+        },
+        {
+         "id": "4.5",
+         "title": "Going abroad: the Madrid System",
+         "kind": "short",
+         "level": 1,
+         "state": "written",
+         "words": 469,
+         "teaches": [
+          "madrid-system"
+         ],
+         "anchor": "45-going-abroad-the-madrid-system"
+        },
+        {
+         "id": "4.6",
+         "title": "Practice",
+         "kind": "practice",
+         "level": 1,
+         "state": "written",
+         "words": 484,
+         "teaches": [],
+         "anchor": "46-practice"
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "title": "Designs, geographical indications, plant varieties and chip layouts",
+       "file": "ipr/chapters/05-other-ip.md",
+       "state": "written",
+       "words": 3587,
+       "sections": [
+        {
+         "id": "5.1",
+         "title": "Industrial designs",
+         "kind": "short",
+         "level": 1,
+         "state": "written",
+         "words": 855,
+         "teaches": [
+          "design"
+         ],
+         "anchor": "51-industrial-designs"
+        },
+        {
+         "id": "5.2",
+         "title": "Geographical indications",
+         "kind": "short",
+         "level": 1,
+         "state": "written",
+         "words": 792,
+         "teaches": [
+          "geographical-indication"
+         ],
+         "anchor": "52-geographical-indications"
+        },
+        {
+         "id": "5.3",
+         "title": "Plant varieties and farmers' rights",
+         "kind": "short",
+         "level": 1,
+         "state": "written",
+         "words": 843,
+         "teaches": [
+          "plant-variety",
+          "farmers-rights",
+          "benefit-sharing"
+         ],
+         "anchor": "53-plant-varieties-and-farmers-rights"
+        },
+        {
+         "id": "5.4",
+         "title": "Layout designs of integrated circuits",
+         "kind": "short",
+         "level": 1,
+         "state": "written",
+         "words": 594,
+         "teaches": [
+          "layout-design"
+         ],
+         "anchor": "54-layout-designs-of-integrated-circuits"
+        },
+        {
+         "id": "5.5",
+         "title": "Practice",
+         "kind": "practice",
+         "level": 1,
+         "state": "written",
+         "words": 503,
+         "teaches": [],
+         "anchor": "55-practice"
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "title": "India's IP system today",
+       "file": "ipr/chapters/06-india-today.md",
+       "state": "written",
+       "words": 3241,
+       "sections": [
+        {
+         "id": "6.1",
+         "title": "The National IPR Policy, 2016, and CIPAM",
+         "kind": "short",
+         "level": 1,
+         "state": "written",
+         "words": 811,
+         "teaches": [
+          "national-ipr-policy",
+          "cipam"
+         ],
+         "anchor": "61-the-national-ipr-policy-2016-and-cipam"
+        },
+        {
+         "id": "6.2",
+         "title": "The schemes: SIPP, PPH, TISC, PFC and Make in India",
+         "kind": "short",
+         "level": 1,
+         "state": "written",
+         "words": 909,
+         "teaches": [
+          "sipp",
+          "pph",
+          "tisc"
+         ],
+         "anchor": "62-the-schemes-sipp-pph-tisc-pfc-and-make-in-india"
+        },
+        {
+         "id": "6.3",
+         "title": "Three case studies: a GI, a startup, a vaccine",
+         "kind": "short",
+         "level": 1,
+         "state": "written",
+         "words": 700,
+         "teaches": [
+          "ip-case-studies"
+         ],
+         "anchor": "63-three-case-studies-a-gi-a-startup-a-vaccine"
+        },
+        {
+         "id": "6.4",
+         "title": "Careers in intellectual property",
+         "kind": "short",
+         "level": 1,
+         "state": "written",
+         "words": 382,
+         "teaches": [
+          "ip-careers"
+         ],
+         "anchor": "64-careers-in-intellectual-property"
+        },
+        {
+         "id": "6.5",
+         "title": "Practice",
+         "kind": "practice",
+         "level": 1,
+         "state": "written",
+         "words": 439,
+         "teaches": [],
+         "anchor": "65-practice"
+        }
+       ]
+      },
+      {
+       "n": 7,
+       "title": "The exam: every question type, answered",
+       "file": "ipr/chapters/07-exam.md",
+       "state": "written",
+       "words": 6894,
+       "sections": [
+        {
+         "id": "7.1",
+         "title": "Writing 2-, 5- and 10-mark answers",
+         "kind": "short",
+         "level": 1,
+         "state": "written",
+         "words": 424,
+         "teaches": [
+          "answer-layouts"
+         ],
+         "anchor": "71-writing-2--5--and-10-mark-answers"
+        },
+        {
+         "id": "7.2",
+         "title": "The 2-mark bank",
+         "kind": "lesson",
+         "level": 1,
+         "state": "written",
+         "words": 2632,
+         "teaches": [
+          "two-mark-bank"
+         ],
+         "anchor": "72-the-2-mark-bank"
+        },
+        {
+         "id": "7.3",
+         "title": "The 5-mark frames",
+         "kind": "lesson",
+         "level": 1,
+         "state": "written",
+         "words": 1398,
+         "teaches": [
+          "five-mark-frames"
+         ],
+         "anchor": "73-the-5-mark-frames"
+        },
+        {
+         "id": "7.4",
+         "title": "The 10-mark frames",
+         "kind": "lesson",
+         "level": 1,
+         "state": "written",
+         "words": 1847,
+         "teaches": [
+          "ten-mark-frames"
+         ],
+         "anchor": "74-the-10-mark-frames"
+        },
+        {
+         "id": "7.5",
+         "title": "The final drill",
+         "kind": "practice",
+         "level": 1,
+         "state": "written",
+         "words": 593,
+         "teaches": [],
+         "anchor": "75-the-final-drill"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "edges": [],
+ "chapter_edges": []
+}
